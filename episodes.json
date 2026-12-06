@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-06T10:42:13.505610+00:00",
-  "count": 514,
+  "updated": "2026-12-06T18:54:21.110416+00:00",
+  "count": 516,
   "episodes": [
+    {
+      "title": "Nehemja",
+      "speaker": "Stefan Björk",
+      "pubDate": "Sun, 06 Dec 2026 16:55:24 GMT",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Stefan Björk<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>",
+      "link": "https://shows.acast.com/karlskogabaptist/episodes/6b15937c74e9ebcc86907c44",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/670bc7f4092cc24098fc385a/e/6b15937c74e9ebcc86907c44/media.mp3"
+    },
+    {
+      "title": "Tro Och tvivel lektion 10",
+      "speaker": "Martin Hårsmar",
+      "pubDate": "Sun, 06 Dec 2026 16:54:50 GMT",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Martin Hårsmar<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>",
+      "link": "https://shows.acast.com/karlskogabaptist/episodes/6b15935b2ca6f8985669ceab",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/670bc7f4092cc24098fc385a/e/6b15935b2ca6f8985669ceab/media.mp3"
+    },
     {
       "title": "Advent",
       "speaker": "Rickard Einefors",
