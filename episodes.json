@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-20T13:13:20.505704+00:00",
-  "count": 517,
+  "updated": "2026-12-20T17:52:45.484163+00:00",
+  "count": 518,
   "episodes": [
+    {
+      "title": "Tro - Jesus kommer",
+      "speaker": "Stanley Eklind",
+      "pubDate": "Sun, 20 Dec 2026 16:28:47 GMT",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Stanley Eklind<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>",
+      "link": "https://shows.acast.com/karlskogabaptist/episodes/6b28023f3ba1e1e9cdfb15bd",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/670bc7f4092cc24098fc385a/e/6b28023f3ba1e1e9cdfb15bd/media.mp3"
+    },
     {
       "title": "Lucia",
       "speaker": "Martin Hårsmar",
