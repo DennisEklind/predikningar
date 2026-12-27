@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-27T16:40:43.491315+00:00",
-  "count": 518,
+  "updated": "2026-12-27T21:06:57.485894+00:00",
+  "count": 519,
   "episodes": [
+    {
+      "title": "Gud med oss",
+      "speaker": "Robin Eklind",
+      "pubDate": "Sun, 27 Dec 2026 16:47:09 GMT",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Robin Eklind<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>",
+      "link": "https://shows.acast.com/karlskogabaptist/episodes/6b31410dc96cb92e487e3767",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/670bc7f4092cc24098fc385a/e/6b31410dc96cb92e487e3767/media.mp3"
+    },
     {
       "title": "Tro - Jesus kommer",
       "speaker": "Stanley Eklind",
